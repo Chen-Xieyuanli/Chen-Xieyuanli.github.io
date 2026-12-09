@@ -273,7 +273,7 @@ I have authored over 100 peer-reviewed papers in leading robotics venues, includ
    
    *Information Fusion  **(Inf. Fusion)***
   
-   Youqi Liao, **<u>Xieyuanli Chen*</u>**, Shuhao Kang, Jianping Li, Zhen Dong, Hongchao Fan, Bisheng Yang
+   Youqi Liao, **<u>Xieyuanli Chen</u>**, Shuhao Kang, Jianping Li, Zhen Dong, Hongchao Fan, Bisheng Yang
 
  - [STCMPR: Robust Cross-Modal Place Recognition with Instance-Aware Alignment and Spatio-Temporal Consistency](https://ieeexplore.ieee.org/abstract/document/11806771) 
    <div class="pub-links">
@@ -295,8 +295,7 @@ I have authored over 100 peer-reviewed papers in leading robotics venues, includ
    </div>
 
    *IEEE Transactions on Automation Science and Engineering **(T-ASE)***
- 
-  Shuaifeng Jiao, **<u>Xieyuanli Chen</u>**, Chenghao Shi, Ziyue Wang, Zhiwen Zeng, Huimin Lu, Zongtan Zhou
+   Shuaifeng Jiao, **<u>Xieyuanli Chen</u>**, Chenghao Shi, Ziyue Wang, Zhiwen Zeng, Huimin Lu, Zongtan Zhou
 
  - [Coupling Structural Descriptors With a Novel Semantic Graph Matching Approach for LiDAR Loop Detection](https://ieeexplore.ieee.org/abstract/document/11454605) 
    <div class="pub-links">
@@ -339,7 +338,7 @@ I have authored over 100 peer-reviewed papers in leading robotics venues, includ
    
    *IEEE Transactions on Automation Science and Engineering **(T-ASE)***
   
-   Lijie Wang, Xiaoyi Zhong, Ziyi Xu, Kaixin Chai, Anke Zhao, Tianyu Zhao, Changjian Jiang, Qianhao Wang, **<u>Xieyuanli Chen*</u>**, Fei Gao
+   Lijie Wang, Xiaoyi Zhong, Ziyi Xu, Kaixin Chai, Anke Zhao, Tianyu Zhao, Changjian Jiang, Qianhao Wang, **<u>Xieyuanli Chen</u>**, Fei Gao
 
 - [LOIC: Open-World Instance Classification in LiDAR Point Clouds](https://ieeexplore.ieee.org/document/11673255/)
    <div class="pub-links">
