@@ -215,6 +215,7 @@
    </div>
 
    *IEEE Transactions on Automation Science and Engineering **(T-ASE)***
+   
    Shuaifeng Jiao, **<u>Xieyuanli Chen</u>**, Chenghao Shi, Ziyue Wang, Zhiwen Zeng, Huimin Lu, Zongtan Zhou
 
  - [Coupling Structural Descriptors With a Novel Semantic Graph Matching Approach for LiDAR Loop Detection](https://ieeexplore.ieee.org/abstract/document/11454605) 
